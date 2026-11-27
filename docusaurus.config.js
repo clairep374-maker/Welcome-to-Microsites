@@ -20,7 +20,7 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://github.com/clairep374-maker/Welcome-to-Microsites.git',
+  url: 'https://clairep374-maker.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/Welcome-to-Microsites/',
